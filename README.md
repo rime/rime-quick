@@ -1,6 +1,6 @@
 # 速成輸入法
 
-配方： ℞ **quick**
+配方：℞ **`quick`**
 
 [Rime](https://rime.im) 速成輸入方案
 
@@ -14,7 +14,13 @@
 
 ## 安裝
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install quick cangjie`
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
+
+```sh
+rime install quick --frontend auto
+```
+
+安裝後按需將方案加入方案列表並重新部署。更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
 
 構建時依賴（Build dependency）：
 
@@ -24,4 +30,6 @@
 
 製成 `quick5.*.bin` 後，使用速成輸入法打字不再需要倉頡方案、詞典。
 
-授權條款：見 [LICENSE](LICENSE)
+## 授權條款
+
+見 [LICENSE](LICENSE)
